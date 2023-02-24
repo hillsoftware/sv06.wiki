@@ -48,7 +48,7 @@
  * `M420 S1`
  
 **I just cant seem to get my bed level enough to get good first layers**
- * This is probably one of the most difficult problems people have with the SV06 some things to check
+ * This is probably one of the most difficult problems people have with the SV06, here are some things to check
  * Level the X gantry with the bed. You can use the soup can method, if you are using my custom firmware you can use the bed tramming routing to help automated leveling the X axis. [Click here to see that part of my video.](https://youtu.be/JlZqCk2kEy4?t=479)
  * Many have found their frame under the pei sheet is not level. You can check with with a straight edge like a ruler or square.  
  * You can check the 5 screws under the pei sheet. If they are loose you can tighten them and see if it helps
