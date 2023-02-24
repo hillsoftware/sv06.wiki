@@ -43,7 +43,7 @@
 **The part cooling seems inconsistent or needs improvement**
  * Check the upgrades section for fan duct upgrade options
 
-** I leveled the bed but the system doesn't seem to be adjusting the Z height based off the bed leveling mesh**
+**I leveled the bed but the system doesn't seem to be adjusting the Z height based off the bed leveling mesh**
  * Make sure you have the following line in your startup g-code after the G28
  * `M420 S1`
  
