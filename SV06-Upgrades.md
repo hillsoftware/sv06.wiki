@@ -5,6 +5,7 @@ Like any 3D printer, there are a lot of awesome upgrades you can do to your SV06
 
 * Display back panel
   1. [SV05 display back cover](https://www.printables.com/model/277111-sovol-sv05-display-back-cover) (works on SV06)
+  2. [SV06 Screen Cover](https://www.printables.com/model/390036-sv06-screen-cover)
 * Bed strain relief
   1. [Cable strain relief](https://www.thingiverse.com/thing:5867741)
   2. [Heat bed cord support](https://www.printables.com/model/382140-sovol-sv06-bed-heater-cord-support)
