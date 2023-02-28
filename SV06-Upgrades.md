@@ -1,7 +1,6 @@
 # Common SV06 Upgrades
 
 Like any 3D printer, there are a lot of awesome upgrades you can do to your SV06. Feel free to let me know if you have any others.
-**
 
 * Display back panel
   1. [SV05 display back cover](https://www.printables.com/model/277111-sovol-sv05-display-back-cover) (works on SV06)
