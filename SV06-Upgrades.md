@@ -8,6 +8,9 @@ Like any 3D printer, there are a lot of awesome upgrades you can do to your SV06
 * Bed strain relief
   1. [Cable strain relief](https://www.thingiverse.com/thing:5867741)
   2. [Heat bed cord support](https://www.printables.com/model/382140-sovol-sv06-bed-heater-cord-support)
+* Extruder cable support
+  1. [SV06 Extruder Cable Support](https://www.printables.com/model/396985-sv06-extruder-cable-support)
+  2. [SV06 Ribbon Cable Tether Adapter](https://www.printables.com/model/392894-sv06-ribbon-cable-tether-adapter)
 * Cooling fans
   1. [5015 part cooling duct](https://www.printables.com/model/361794-sv06-5015-part-cooling-duct)
   2. [5015 fan duct (cost $4)](https://cults3d.com/en/3d-model/tool/sovol-sv06-fan-duct-5015-cfd-optimized)
