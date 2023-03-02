@@ -29,9 +29,9 @@
  
 **While homing their are grinding noises as the print head hits the left of the frame or the bed hits the back of the unit.**
 
- * First try resetting the EEPROM by going to the Configuration / Advanced / Initialize EEPROM
- * If it persists go to Configuration / Advanced / TMC Drivers / Sensorless Homing and adjust the X or Y value (X if your print head grinds on the left of the frame when homing, or Y if the bed grinds in the back when homing). Increase the current value by 5 and re-home. If it persists keep increasing the value by 5.  Once you get a value that works make sure to go to Configuration / Save Settings so the changes persists
- * If you can't find a value that works try to re-flash the firmware (see re-flashing section)
+ * Go to Configuration / Advanced / TMC Drivers / Sensorless Homing and adjust the X or Y value (X if your print head grinds on the left of the frame when homing, or Y if the bed grinds in the back when homing). Increase the current value by 5 and re-home. If it persists keep increasing the value by 5.  Once you get a value that works make sure to go to Configuration / Save Settings so the changes persists
+ * Try resetting the EEPROM by going to the Configuration / Advanced / Initialize EEPROM
+ * If you can't find a value that works and the reset of EEPROM didn't work, try to re-flash the firmware (see re-flashing section)
 
 ***
 
